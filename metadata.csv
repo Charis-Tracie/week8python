@@ -1,0 +1,16 @@
+import pandas as pd
+
+data = {
+    'cord_uid': ['abc123', 'def456', 'ghi789'],
+    'title': ['COVID-19 and global health', 'SARS-CoV-2 structure study', 'Pandemic response systems'],
+    'abstract': ['This study explores...', 'This paper discusses...', 'We examine pandemic...'],
+    'publish_time': ['2020-04-12', '2021-02-18', '2020-09-30'],
+    'authors': ['John Smith', 'Mary Jones', 'Chen Wei'],
+    'journal': ['Nature', 'Lancet', 'Science'],
+    'source_x': ['WHO', 'PMC', 'bioRxiv']
+}
+
+df = pd.DataFrame(data)
+df.to_csv('metadata.csv', index=False)
+
+print("✅ Sample metadata.csv file created!")
